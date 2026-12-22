@@ -1,0 +1,64 @@
+# CYBERGUARD AI – Intelligent Cybersecurity Response Planner
+
+I want to build a project called **CYBERGUARD AI** for my final-year academic project. It should be an interactive, modern cybersecurity SOC dashboard that demonstrates how AI and decision-making techniques can help detect cyberattacks and choose the best defence strategy.
+
+I want to develop it mainly using **Python in Google Colab**, with interactive widgets, Plotly graphs, Pandas, NumPy and NetworkX. The dashboard should have a premium dark cybersecurity theme and should be easy to demonstrate in front of my professor.
+
+### Main Features
+
+1. **SOC Dashboard:** Show security status, detected attacks, threat levels, affected systems, financial losses and response performance.
+
+2. **Attack Simulator:** Simulate different attacks such as phishing, ransomware, DDoS and mixed attacks using synthetic data.
+
+3. **Attack Pattern Analysis:** Show the complete attack lifecycle through an interactive flowchart, including initial access, execution, persistence, privilege escalation, lateral movement, impact, detection and recovery.
+
+4. **Network Traffic Analysis:** Display simulated network traffic, source and destination details, protocols, suspicious connections, traffic spikes and anomaly detection.
+
+5. **Network Topology:** Create an interactive network wireframe showing employees, servers, databases, cloud systems, firewalls and compromised or protected devices. Highlight how an attack spreads through the network.
+
+6. **Three-LLM Collaboration:** Integrate three specialized AI agents:
+   - Threat Intelligence Analyst – identifies attack patterns and threats.
+   - Defence Strategist – suggests suitable defence actions.
+   - Risk and Financial Analyst – evaluates cost, risk and possible losses.
+
+   Show how these agents communicate, compare their recommendations and produce a final decision. Include a simulated fallback if API access is unavailable.
+
+7. **MDP Decision Engine:** Implement a proper Markov Decision Process using states, actions, transition probabilities, rewards, Bellman equations and value iteration to identify the best response.
+
+8. **Game Theory:** Create an attacker-versus-defender payoff matrix and calculate Nash equilibrium or mixed strategies where applicable.
+
+9. **What-If Analysis:** Provide sliders to change attack frequency, threat severity, detection accuracy, attacker aggressiveness, security budget and defence investment. All results and graphs should update based on the selected values.
+
+10. **Budget Optimizer:** Allocate the security budget across email security, endpoint protection, network defence, threat monitoring and backup systems.
+
+11. **Incident Response:** Allow me to select actions such as Monitor, Isolate, Block and Recover, then show the simulated results before and after applying the defence.
+
+12. **Strategy Comparison:** Compare Monitor Only, Reactive Defence, Aggressive Defence and Adaptive AI Defence based on cost, risk, response time and effectiveness.
+
+### Advanced Visualizations
+
+I want at least these six advanced graphs:
+- Attack Surface Network Graph
+- Sankey Attack Response Flow
+- Risk Probability Heatmap
+- Parallel Coordinates Strategy Comparison
+- Monte Carlo Financial Loss Distribution
+- Cost vs Risk Pareto Frontier
+
+Also include network traffic graphs such as traffic over time, protocol distribution, source-to-destination flow and anomaly detection.
+
+Every graph should have a proper title, axis labels, legend, hover information and a short explanation of what it tells the analyst. All graphs must be connected to the same simulation data.
+
+### Important Requirements
+
+- Make the dashboard fully interactive, not just a collection of static charts.
+- All sliders, buttons and dropdowns must work and update the relevant results.
+- Use realistic but clearly labelled synthetic cybersecurity data.
+- Keep the attack simulation, network traffic, AI agents, MDP, Game Theory and graphs connected to one common simulation.
+- Include three ready-made demo scenarios: normal security, high ransomware attack and a major cyber crisis.
+- Add an executive report section with downloadable PDF and CSV reports.
+- Explain the mathematical calculations and decision-making methods so I can explain them during my project presentation.
+- Use MITRE ATT&CK as a reference for attack tactics and techniques where appropriate.
+- Do not use fake real-time monitoring or claim that the project is production-ready.
+
+Finally, provide the **complete working Python code**, preferably in a well-organized Google Colab notebook. Include all required installations, clear comments, instructions to run the project, and troubleshooting guidance. Please avoid pseudocode, non-functional controls and hardcoded graph results. I want a polished, practical and impressive project that I can confidently demonstrate to my professor.
